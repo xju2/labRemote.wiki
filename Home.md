@@ -1,4 +1,5 @@
 # Welcome to the labRemote wiki!
+Look at **settings.js** to see if settings make sense. 
 I will try to tabulate possible problems and their corresponding solutions
 
 |  Problem |  Solution | 
