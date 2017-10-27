@@ -1,5 +1,5 @@
 # Welcome to the labRemote wiki!
-Look at **settings.js** to see if settings make sense. 
+Look at [settings.js](https://github.com/xju2/labRemote/blob/master/gui/WaferProberGUI/settings.js) to see if settings make sense. 
 I will try to tabulate possible problems and their corresponding solutions
 
 |  Problem |  Solution | 
