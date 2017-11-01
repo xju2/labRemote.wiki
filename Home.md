@@ -6,3 +6,4 @@ I will try to tabulate possible problems and their corresponding solutions
 |---|---|
 | Cannot Connect to XY station | `ls /dev/ttyACM*`; then change *xy_device* in *settings.js* |
 | Cannot Connect to Z station | check Ethernet.    |
+| Camera cannot display images | run on terminal `mplayer tv:// -tv driver=v4l2:norm=NTSC:device=/dev/video0:input=0` |
