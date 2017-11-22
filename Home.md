@@ -1,8 +1,8 @@
 # Welcome to the labRemote wiki!
 
 ## Some parameters.
-RD53A chip size: width x height = 11.537 x 20.0654 [mm].
-Stepping size in a wafer: 23.6000 x 28.7998 [mm].
+  * RD53A chip size: width x height = 11.537 x 20.0654 [mm].
+  * Stepping size in a wafer: 23.6000 x 28.7998 [mm].
  
 
 ## Possible problems.
