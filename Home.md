@@ -15,4 +15,11 @@ I will try to tabulate possible problems and their corresponding solutions
 | Cannot Connect to Z station | check Ethernet.    |
 | Camera cannot display images | run on terminal `mplayer tv:// -tv driver=v4l2:norm=NTSC:device=/dev/video0:input=0` |
 
+## Python with openCV
+OpenCV is compiled with a supported with python in a [conda](https://conda.io/docs/user-guide/tasks/manage-environments.html) environment. It can be activated by:
+```unix
+source /home/pixel/miniconda3/bin/activate
+source activate py3.5
+```
+Jupyter is also installed. `jupyter notebook`
 
