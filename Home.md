@@ -6,7 +6,7 @@
   * Image size: 640 x 480 [pixels].
   * Length per pixel: 
      * for magnification of 2x: 0.002 mm/pixel; 
-     * for magnification of 50x: 0.0046 mm / 480 pixel = 9.58 nm/pixel
+     * for magnification of 50x: 0.046 mm / 480 pixel = 95.8 nm/pixel
  
 
 ## Possible problems.
