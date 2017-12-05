@@ -3,6 +3,8 @@
 ## Some parameters.
   * RD53A chip size: width x height = 11.537 x 20.0654 [mm].
   * Stepping size in a wafer: 23.6000 x 28.7998 [mm].
+  * Image size: 640 x 480 [pixels].
+  * Length per pixel: for magnification of 2x: 0.002 mm/pixel; for magnification of 50x: 0.0046 mm / 480 pixel = 9.58 nm/pixel
  
 
 ## Possible problems.
