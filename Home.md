@@ -6,7 +6,7 @@
   * Wire bond pads at bottom: 58 x 86 [&mu;m], with 100 &mu;m pitch; ones at top for 'dedicated measurements' with 200 &mu;m pitch.
   * Chip Matrix: 192 x 400 pixels of 50 &mu;m x 50 &mu;m.
   * Image size: 640 x 480 [pixels].
-  * Length per pixel: 
+  * Length per image-pixel: 
      * for magnification of 2x: 2 &mu;m/pixel; 
      * for magnification of 50x: 46 &mu;m / 480 pixel = 95.8 nm/pixel
  
