@@ -7,8 +7,8 @@
   * Chip Matrix: 192 x 400 pixels of 50 &mu;m x 50 &mu;m.
   * Image size: 640 x 480 [pixels].
   * Length per pixel: 
-     * for magnification of 2x: 0.002 mm/pixel; 
-     * for magnification of 50x: 0.046 mm / 480 pixel = 95.8 nm/pixel
+     * for magnification of 2x: 2 &mu;m/pixel; 
+     * for magnification of 50x: 46 &mu;m / 480 pixel = 95.8 nm/pixel
  
 
 ## Possible problems.
