@@ -9,7 +9,7 @@
   * Length per image-pixel: 
      * for magnification of 2x: 2 &mu;m/pixel; 
      * for magnification of 50x: 46 &mu;m / 480 pixel = 95.8 nm/pixel
-  * Typical in contact position: <p style="color:red">z = 5.735 mm</p>
+  * Typical in contact position: ~~z = 5.735 mm~~
  
 
 ## Possible problems.
